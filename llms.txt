@@ -1,0 +1,18 @@
+# Sampple Health Data Mover
+
+> Sampple Health Data Mover is an iPhone app that imports a Samsung Health export into Apple Health: sleep, heart rate, steps, workouts with their routes, weight and more. Everything happens on the iPhone.
+
+Made by Lightboat. Not affiliated with or endorsed by Samsung or Apple. The app collects no data.
+
+## Pages
+
+- [Facts](https://vcxzvfe.github.io/sampple/en/facts.html): What the app imports and what it cannot import and why, what is free, the price of the 1-Year Pass, privacy, the iOS it needs.
+- [Guide](https://vcxzvfe.github.io/sampple/en/guide.html): How to move Samsung Health data to Apple Health on iPhone, step by step, with the names of the buttons on the Samsung phone.
+- [Help](https://vcxzvfe.github.io/sampple/en/index.html): Questions and answers: checking the result in Apple Health, removing records, times, the 1-Year Pass, refunds, the transfer between the phones.
+- [Privacy policy](https://vcxzvfe.github.io/sampple/en/privacy.html): The app collects no data; what the app, the purchase and a message to support involve.
+- [Press kit](https://vcxzvfe.github.io/sampple/en/press.html): The app in short, its icon, screenshots and a contact address.
+- [App Store](https://apps.apple.com/app/id6838955655): The app's page on the App Store; a free download for iPhone.
+
+## Languages
+
+- The guide, the help and the privacy policy exist in 17 languages, each in its own folder: ar, de, en, es, fi, fr, it, ja, ko, nb, nl, pl, pt-BR, sv, tr, zh-Hans, zh-Hant. For example https://vcxzvfe.github.io/sampple/de/guide.html
